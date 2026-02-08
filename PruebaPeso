@@ -1,0 +1,60 @@
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
+public class PruebaPeso {
+        private Peso Peso;
+
+        @Test
+        @DisplayName("Comprobamos que el constructor inicializa el valo a 0 de peso por defecto")
+        void testConstructor() {
+        Peso p = new Peso();
+        assertEquals(0, p.getPeso());
+        }
+
+        @Test
+        @DisplayName("Comprobamos que sucede cuando el peso es negativo")
+        void testSetPesoNegativo() {
+        Peso p = new Peso();
+        p.setPeso(-10.0);
+        assertEquals(0,p.getPeso());
+        }
+
+        @Test
+        @DisplayName("Comprobamos que sucede cuando el peso es positivo")
+        void TestsetPesoPositivo() {
+        Peso p = new Peso();
+        p.setPeso(30);
+        assertEquals(30,p.getPeso());
+        }
+
+        @Test
+        @DisplayName("Comprobamos como se comporta el método al realizar la conversioón a gramos")
+        void TestgetGramos(){
+        Peso p = new Peso();
+        p.setPeso(1);
+        assertEquals(1000,p.getGramos());
+
+        }
+
+        @Test
+        @DisplayName("Comprobamos como se comporta el método al realizar la conversioón a libras")
+        void Testgetlibras(){
+        Peso p = new Peso();
+        p.setPeso(1);
+        assertEquals(564.376,p.getLibras());
+        }
+
+        @Test
+        @DisplayName("Comprobamos como se comporta el método al realizar la conversioón a onzas")
+        void TestgetOnzas(){
+        Peso p = new Peso();
+        p.setPeso(1);
+        assertEquals(35.2735,p.getOnzas());
+        }
+
+
+
+
+
+    }
