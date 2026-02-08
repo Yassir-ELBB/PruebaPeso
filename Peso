@@ -1,0 +1,55 @@
+public class Peso {
+
+    private double peso;
+
+    public Peso(){
+
+        peso = 0;
+
+    }
+    public double getPeso() {
+        return peso;
+
+    }
+
+    public void setPeso(double peso) {
+
+        if(peso > 0)
+
+            this.peso = peso;
+
+        else peso = 0;
+
+    }
+
+    public double getGramos(){
+
+        double resultado;
+
+        resultado = peso * 1000;
+
+        return resultado;
+
+    }
+
+    public double getLibras(){
+
+        double resultado;
+
+        resultado = getOnzas() / 0.0625;
+
+        return resultado;
+
+    }
+
+    public double getOnzas(){
+
+        double resultado;
+
+        resultado = getGramos() / 28.35;
+
+        return resultado;
+
+    }
+
+}
